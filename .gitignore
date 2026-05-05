@@ -1,0 +1,22 @@
+# Środowisko wirtualne – każdy tworzy je lokalnie z requirements.txt
+.venv/
+venv/
+env/
+
+# Baza danych – dane lokalne, nie wersjonujemy
+*.db
+*.sqlite
+
+# Cache Pythona
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# System macOS
+.DS_Store
+
+# Streamlit cache
+.streamlit/
